@@ -8,8 +8,6 @@ eval "$(fzf --bash)"
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
-# alias ls='exa'
-alias cl='clear'
 alias suspend="systemctl suspend"
 alias hibernate="systemctl hibernate"
 alias ls='ls --color=auto'
