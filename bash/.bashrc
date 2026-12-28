@@ -34,3 +34,5 @@ export HISTCONTROL=ignoreboth:erasedups
 shopt -s histappend
 export HISTSIZE=-1
 export HISTFILESIZE=-1
+export EDITOR="vim"
+export VISUAL="vim"
