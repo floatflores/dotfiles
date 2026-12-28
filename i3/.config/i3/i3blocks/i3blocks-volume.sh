@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 volume_command="$(pactl get-sink-volume @DEFAULT_SINK@ | grep -Eo '[0-9]+%' | head -n1 | sed 's/%//')"
 status="$(pactl get-sink-mute @DEFAULT_SINK@)"
 

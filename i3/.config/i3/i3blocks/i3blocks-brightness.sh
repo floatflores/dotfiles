@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 brightness="$(brightnessctl i | grep -Eo "[0-9]+%" | sed 's/%//')"
 
 symbol="bad"

@@ -29,7 +29,7 @@ for_window [all] border pixel 2
 # https://wiki.archlinux.org/index.php/XDG_Autostart
 exec --no-startup-id dex --autostart --environment i3
 
-exec dbus-launch --sh-syntax --exit--with-session
+exec dbus-launch --sh-syntax --exit-with-session
 exec --no-startup-id fcitx5
 exec --no-startup-id discord
 exec --no-startup-id steam

@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 POWER="/sys/class/power_supply"
 BAT="BAT0"
 
@@ -7,7 +9,7 @@ color=""
 
 case "$status" in
   "Discharging")
-    if [ "$level" -eq 100];then 
+    if [ "$level" -eq 100 ]; then
       icon=""
       color="#BED37F"
     elif [ "$level" -gt 75 ]; then

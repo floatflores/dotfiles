@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 read cpu user nice system idle iowait irq softirq steal guest guest_nice < /proc/stat
 
 sleep 0.5
