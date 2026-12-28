@@ -8,21 +8,5 @@ if status is-interactive
     alias ls="ls --color"
     alias suspend="systemctl suspend"
     alias hibernate="systemctl hibernate"
-    set -gx PATH /home/flor/.local/lib/idea-IC-251.26094.121/bin/ $PATH
-    set -gx PATH /home/flor/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/ $PATH
 end
-
-
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-if test -f /home/flor/.anaconda/bin/conda
-    eval /home/flor/.anaconda/bin/conda "shell.fish" "hook" $argv | source
-else
-    if test -f "/home/flor/.anaconda/etc/fish/conf.d/conda.fish"
-        . "/home/flor/.anaconda/etc/fish/conf.d/conda.fish"
-    else
-        set -x PATH "/home/flor/.anaconda/bin" $PATH
-    end
-end
-# <<< conda initialize <<<
 
